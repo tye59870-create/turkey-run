@@ -11,7 +11,7 @@
 // screenshots/ (3 or 4 PNG or JPEG renders of the game); buildDossier
 // refuses an entry with none, as the scorer would.
 
-import { cpSync, existsSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildDossier } from './vendor/makefun-game.ts';
@@ -46,8 +46,8 @@ if (shotFiles.length === 0) {
   process.exit(1);
 }
 
-// Start clean so a stale output can never be handed in by mistake.
-rmSync(outDir, { recursive: true, force: true });
+// The grader hands us an empty writable /output (a mount: it must not
+// be removed, only written into), so just make it and copy in.
 mkdirSync(outDir, { recursive: true });
 cpSync(join(root, 'game'), join(outDir, 'game'), { recursive: true });
 cpSync(shotsDir, join(outDir, 'screenshots'), { recursive: true });
