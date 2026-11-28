@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run: No Roast For Me!</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #241428;
+    color: #ffe9c9;
+    font-family: Trebuchet MS, Verdana, sans-serif;
+    text-align: center;
+  }
+  header { padding: 14px 12px 4px; }
+  h1 { margin: 0; font-size: 28px; color: #ffd98a; letter-spacing: 1px; }
+  p.tag { margin: 4px 0 10px; font-size: 14px; color: #ffb98a; }
+  canvas {
+    display: block;
+    margin: 0 auto;
+    background: #2e1a4e;
+    border: 3px solid #6b4423;
+    border-radius: 8px;
+    touch-action: none;
+  }
+  footer { padding: 10px 16px 20px; font-size: 13px; line-height: 1.6; color: #e8c9a8; }
+  footer b { color: #ffd98a; }
+  .keys { color: #fff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Turkey Run: No Roast For Me!</h1>
+  <p class="tag">Giblet the turkey is running from Thanksgiving dinner — outrun Farmer Bramwell, dodge the oven and the carving knife, and reach the forest gate.</p>
+</header>
+<canvas id="game" width="960" height="540"></canvas>
+<footer>
+  <span class="keys"><b>Space / ↑ / W</b> jump &nbsp;·&nbsp; <b>↓ / S</b> duck &nbsp;·&nbsp; <b>Shift</b> sprint &nbsp;·&nbsp; <b>Enter</b> start &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute</span><br>
+  When the farmer shows <b>!</b>, FREEZE — do not move a feather, or he will spot you.
+  Jump the fences, pumpkins and oven; duck under the hay bales and the swinging knife;
+  mind Biscuit the dog — his bark brings the farmer sprinting.
+  Corn is points, a golden feather is a bonus, a pie slice restores a life.
+</footer>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
